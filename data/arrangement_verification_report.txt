@@ -1,0 +1,42 @@
+Parsed file successfully.
+Dimension: 19
+Number of points: 11948
+Inner product coefficients: standard Euclidean (all 1)
+
+Point-type counts
+-----------------
+Type 1 (permutations of (±2, ±2, 0^17)): 684
+Type 2 (odd signings on 78 weight-8 supports): 9984
+Type 3 (all-±sqrt(8/19) vectors): 1280
+
+Type 1 check: every 2-subset of coordinates appears with all four sign patterns.
+Type 2 check: there are 78 supports of weight 8, each with all 128 odd sign patterns,
+and the support code has minimum distance 8 (equivalently, intersections of size at most 4).
+Type 3 check: the sign code has size 1280 and minimum distance 5.
+Orthogonality check: every type-3 sign word is orthogonal mod 2 to every type-2 support.
+
+Provenance check: the file matches the canonical point list generated from the paper's construction.
+
+Consequences for inner products
+-------------------------------
+All points have squared norm 8:
+  • Type 1: 2^2 + 2^2 = 8
+  • Type 2: eight coordinates equal to ±1
+  • Type 3: 19 · (8/19) = 8
+
+For distinct points, the inner products are bounded as follows.
+  • Type 1 vs. Type 1: at most 4.
+  • Type 1 vs. Type 2: at most 4.
+  • Type 1 vs. Type 3: at most 4·sqrt(8/19) < 4.
+  • Type 2 vs. Type 2: at most 4.
+    - same support: two odd signings differ in at least two coordinates;
+    - different supports: the supports intersect in at most four coordinates.
+  • Type 2 vs. Type 3: at most 6·sqrt(8/19) < 4.
+    Orthogonality forces the type-3 signs to be even on the support, while type-2 signs are odd,
+    so there is at least one sign mismatch on the eight nonzero coordinates.
+  • Type 3 vs. Type 3: if d is the Hamming distance between the corresponding 19-bit words, then
+      <u,v> = (8/19)(19 - 2d) ≤ (8/19)(19 - 10) = 72/19 < 4,
+    because the minimum distance is 5.
+
+Therefore every inner product between distinct points is at most 4.
+Hence the file describes a 11948-point kissing configuration in R^19.

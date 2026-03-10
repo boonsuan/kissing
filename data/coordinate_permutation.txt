@@ -1,0 +1,10 @@
+Coordinate permutation from the paper's coordinates to a standard
+5-punctured extended binary Golay model
+==============================================
+
+One-line notation:
+[1, 9, 4, 8, 16, 3, 2, 19, 11, 17, 18, 5, 14, 6, 13, 7, 10, 15, 12]
+
+Meaning: paper coordinate i is sent to standard coordinate perm[i].
+The standard model is obtained by puncturing coordinates 20, 21, 22, 23, 24
+of a standard cyclic extended binary Golay code of length 24.
