@@ -1,6 +1,6 @@
 # Improved kissing number in 19 dimensions — supplementary verification code and data
 
-This repository accompanies the paper *A new lower bound for the kissing number in 19 dimensions*.
+This repository accompanies the paper [*A new lower bound for the kissing number in 19 dimensions*](https://arxiv.org/abs/2603.10425).
 Its purpose is to make the paper's finite computations and the final 11948-point
 configuration easy to audit.
 
